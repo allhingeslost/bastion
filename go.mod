@@ -1,4 +1,4 @@
-module github.com/allhingeslost/bastionlimit-go
+module github.com/allhingeslost/bastion
 
 go 1.27.4
 
