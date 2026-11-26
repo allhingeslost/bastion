@@ -1,6 +1,6 @@
-# BastionLimit Go
+# Bastion
 
-BastionLimit Go is a flexible and efficient rate limiting package for Go, designed to work with a variety of caching systems, including Redis, RedisCluster, ValKey, KeyDB, DragonflyDB, and Kvrocks. It implements a leaky bucket algorithm to help you control the rate of requests and manage traffic surges effectively.
+Bastion is a flexible and efficient rate limiting package for Go, designed to work with a variety of caching systems, including Redis, RedisCluster, ValKey, KeyDB, DragonflyDB, and Kvrocks. It implements a leaky bucket algorithm to help you control the rate of requests and manage traffic surges effectively.
 
 ## Features
 
@@ -16,15 +16,15 @@ BastionLimit Go is a flexible and efficient rate limiting package for Go, design
 
 ## Installation
 
-To install BastionLimit Go, use the following command.
+To install Bastion, use the following command.
 
 ```bash
-go get github.com/allhingeslost/bastionlimit-go
+go get github.com/allhingeslost/bastion
 ```
 
 ## Usage
 
-Here's a basic example of how to use BastionLimit Go.
+Here's a basic example of how to use Bastion.
 
 ```go
 package main
@@ -34,7 +34,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/allhingeslost/bastionlimit-go/leakybucket"
+	"github.com/allhingeslost/bastion/leakybucket"
 	"github.com/go-redis/redis/v9"
 )
 
